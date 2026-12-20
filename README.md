@@ -32,16 +32,23 @@ Developed as part of the Programming for AI course at FAST-NUCES Islamabad.
 
 <div align="center">
 
-<img src="assets/forklift.jpg" width="80%" alt="Ishara Forklift Prototype">
-
-<p><i>Ishara — Physical Forklift Prototype</i></p>
-
-<img src="assets/glove.jpg" width="65%" alt="Wearable Gesture Control Glove">
-
-<p><i>Sensor-Equipped Wearable Controller</i></p>
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/forklift.jpeg" width="100%" alt="Ishara Forklift Prototype">
+      <br>
+      <b>Physical Forklift Prototype</b>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/glove.jpeg" width="100%" alt="Wearable Gesture Controller">
+      <br>
+      <b>Wearable Gesture Controller</b>
+    </td>
+  </tr>
+</table>
 
 <a href="https://lnkd.in/p/dGN_e9fn">
-<img src="https://img.shields.io/badge/View_Project_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
+  <img src="https://img.shields.io/badge/View_Project_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
 </a>
 
 </div>
@@ -252,8 +259,8 @@ Ishara-Gesture-Controlled-Forklift/
 ├── Forklift_Receiver.ino
 │
 ├── assets/
-│   ├── forklift.jpg
-│   └── glove.jpg
+│   ├── forklift.jpeg
+│   └── glove.jpeg
 │
 └── README.md
 ```
@@ -262,7 +269,7 @@ Ishara-Gesture-Controlled-Forklift/
 |---|---|
 | `Glove_Transmitter.ino` | Sensor processing, gesture recognition, and wireless transmission |
 | `Forklift_Receiver.ino` | Motor control, protective logic, and receiver feedback |
-| `assets/` | Project photographs |
+| `assets/` | Physical prototype photographs |
 | `README.md` | Project documentation |
 
 ---
